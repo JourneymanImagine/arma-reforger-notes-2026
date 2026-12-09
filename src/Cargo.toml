@@ -1,0 +1,7 @@
+[package]
+name = "arma_reforger_notes_2026"
+version = "0.5.4"
+edition = "2021"
+
+[dependencies]
+# f5nc-04ea
