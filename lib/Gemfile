@@ -1,0 +1,5 @@
+# arma-reforger-notes-2026 gems (build eh3t-0b3f18)
+source "https://rubygems.org"
+
+gem "minitest"
+# 5yz5-54fb
